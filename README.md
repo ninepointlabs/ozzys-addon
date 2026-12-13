@@ -15,7 +15,7 @@ It's a sibling of [Gunnar's Addon](https://github.com/ninepointlabs/gunnars-addo
 [Tristan's Addon](https://tristans-addon.myazerothlife.com) (Paladin), from the makers of
 [My Azeroth Life](https://myazerothlife.com).
 
-> **Status:** v0.1.0, not released yet. Not tested in game. See `STATUS.md` for decisions, gaps and the in-game checklist.
+> **Status:** v0.1.0 released 2026-12-12. Not tested in game yet. See `STATUS.md` for decisions, gaps and the in-game checklist.
 
 - WoW Forever only (`WOW_PROJECT_ID 18`), Interface `16001`. No Ace3; Blizzard API only. MIT.
 - What the Forever API can and can't read for this addon is in [docs/API-CHECK.md](docs/API-CHECK.md). The research
@@ -24,8 +24,6 @@ It's a sibling of [Gunnar's Addon](https://github.com/ninepointlabs/gunnars-addo
 ## Install
 
 ### With OmaForge (Linux)
-
-Once a release exists:
 
 ```sh
 omaforge install -c forever github:ninepointlabs/ozzys-addon

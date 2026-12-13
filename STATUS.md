@@ -1,7 +1,7 @@
 # Status: Ozzy's Addon v0.1.0
 
-Built 2026-12-12 on branch `feature/v0.1.0`. **Not tested in game.** Not tagged, not released, not installed in the
-live AddOns folder.
+Built 2026-12-12. PR #1 merged and v0.1.0 released the same day (tag `v0.1.0`; assets `OzzysAddon-v0.1.0.zip` and
+`release.json`, flavor forever, Interface 16001). **Not tested in game yet.**
 
 ## Checks run (headless)
 
@@ -82,7 +82,7 @@ with everything off.
 
 ## In-game checklist for Tim
 
-Install from the PR branch with `tools/install-dev.sh` (only after review; this build did not install anything).
+Install with `omaforge install -c forever github:ninepointlabs/ozzys-addon`.
 
 1. `/ozzy` opens the window; no Lua errors at login (with `/console scriptErrors 1`).
 2. Settings > Features: turn each switch off and on. Its frame or screen goes and comes back without `/reload`. Turn a

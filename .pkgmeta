@@ -1,0 +1,9 @@
+package-as: OzzysAddon
+
+ignore:
+  - README.md
+  - STATUS.md
+  - docs
+  - tools
+  - tests
+  - research
